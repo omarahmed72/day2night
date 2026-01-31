@@ -1,0 +1,627 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Day2Night</title>
+    <link rel="icon" type="image/x-icon" href="assets/logo.png" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="top-bar">
+      <div class="container d-flex justify-content-between align-items-center">
+        <div class="d-flex align-items-center">
+          <i class="fa-solid fa-location-dot me-2"></i>
+          <span class="fw-bold">Tanta</span>
+          <span class="mx-2 d-none d-md-inline">|</span>
+          <span class="d-none d-md-inline"
+            >Alexandria Agricultural Road, next to Al Shajara neighborhood</span
+          >
+        </div>
+        <div>
+          <a href="index-ar.html" class="text-decoration-none text-dark fw-bold"
+            >عربي</a
+          >
+          <span class="me-2">|</span>
+          <span
+            ><i class="fa-solid fa-phone-flip"></i>
+            <a
+              href="tel:+201103400145"
+              class="text-decoration-none text-dark fw-bold"
+              >01103400145</a
+            ></span
+          >
+        </div>
+      </div>
+    </div>
+
+    <div class="container py-3">
+      <div class="row align-items-center">
+        <div class="col-md-4 d-none d-md-block"></div>
+        <div class="col-md-4 col-12 mb-3 mb-md-0">
+          <div
+            class="d-flex justify-content-between align-items-center d-md-block text-center"
+          >
+            <div
+              class="d-md-none cursor-pointer"
+              data-bs-toggle="offcanvas"
+              data-bs-target="#categoriesMenu"
+            >
+              <i
+                class="fas fa-bars fa-lg"
+                style="color: var(--primary-blue)"
+              ></i>
+            </div>
+            <a href="index.html">
+              <img
+                src="assets/logo (4).png"
+                class="logo img-fluid"
+                alt="Day2Night"
+              />
+            </a>
+            <div class="d-md-none d-flex gap-3 align-items-center">
+              <i
+                class="far fa-user"
+                style="font-size: 1rem; color: var(--primary-blue)"
+              ></i>
+              <i
+                class="far fa-heart"
+                style="font-size: 1rem; color: var(--primary-blue)"
+              ></i>
+              <div class="position-relative d-inline-block">
+                <i
+                  class="fas fa-shopping-cart"
+                  style="font-size: 1rem; color: var(--primary-blue)"
+                ></i>
+                <span
+                  class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+                  style="font-size: 0.5rem; left: 80% !important"
+                  >2</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 col-12">
+          <div class="search-container ms-auto">
+            <input
+              type="text"
+              class="form-control search-input p-3"
+              placeholder="Search Products..."
+            />
+            <button class="search-btn"><i class="fas fa-search"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom-menu container mb-4 d-none d-md-block">
+      <div
+        class="d-flex align-items-center justify-content-between border-bottom pb-3"
+      >
+        <div class="nav-scroller">
+          <div
+            class="fw-bold me-4 category-trigger"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#categoriesMenu"
+          >
+            <i class="fas fa-bars me-2"></i>
+            <span class="d-none d-sm-inline">All categories</span>
+          </div>
+          <a href="#" class="nav-link-custom">Fruits & Veg</a>
+          <a href="#" class="nav-link-custom">Dairy & Eggs</a>
+          <a href="#" class="nav-link-custom">Snacks</a>
+          <a href="#" class="nav-link-custom">Meat & Poultry</a>
+          <a href="#" class="nav-link-custom deals-link"> Deals & Offres</a>
+        </div>
+        <div class="user-icons d-flex align-items-center flex-shrink-0">
+          <i class="far fa-user icon-btn"></i>
+          <i class="far fa-heart icon-btn"></i>
+          <div class="position-relative d-inline-block">
+            <i class="fas fa-shopping-cart icon-btn"></i>
+            <span
+              class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+              style="font-size: 0.5rem; left: 80% !important"
+              >2</span
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="categoriesMenu">
+      <div class="offcanvas-header">
+        <div>
+          <h5 class="menu-title mb-0">Start Shopping!</h5>
+          <p class="menu-subtitle small">By Categories</p>
+        </div>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="offcanvas"
+          aria-label="Close"
+          id="closeSidebarBtn"
+        ></button>
+      </div>
+      <div class="offcanvas-body">
+        <nav class="navbar offcanvas-navbar w-100 p-0">
+          <ul class="navbar-nav w-100">
+            <li class="nav-item">
+              <a class="nav-link" href="#">
+                <div class="d-flex align-items-center">
+                  <span>Offers</span>
+                </div>
+              </a>
+            </li>
+
+            <li class="nav-item has-submenu">
+              <div class="nav-link">
+                <div class="d-flex align-items-center">
+                  <span>Groceries</span>
+                </div>
+              </div>
+              <div class="mobile-submenu-container"></div>
+            </li>
+
+            <li class="nav-item has-submenu">
+              <div class="nav-link">
+                <div class="d-flex align-items-center">
+                  <span>Dairy Products and Cheese</span>
+                </div>
+                <i class="fas fa-arrow-right arrow-indicator"></i>
+              </div>
+
+              <div class="source-submenu">
+                <ul class="flyout-list-content">
+                  <li class="flyout-header">
+                    <span>Dairy Products and Cheese</span>
+                  </li>
+                  <li><a href="#" class="sub-link">Milk</a></li>
+                  <li><a href="#" class="sub-link">Cheese</a></li>
+                </ul>
+              </div>
+
+              <div class="mobile-submenu-container"></div>
+            </li>
+
+            <li class="nav-item has-submenu">
+              <div class="nav-link">
+                <div class="d-flex align-items-center">
+                  <span>Beverages</span>
+                </div>
+                <i class="fas fa-arrow-right arrow-indicator"></i>
+              </div>
+
+              <div class="source-submenu">
+                <ul class="flyout-list-content">
+                  <li class="flyout-header">Beverages</li>
+                  <li>
+                    <a href="#" class="sub-link">Hot Drinks(Coffee and Tea)</a>
+                  </li>
+                  <li><a href="#" class="sub-link">Cold Drinks</a></li>
+                </ul>
+              </div>
+
+              <div class="mobile-submenu-container"></div>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">
+                <div class="d-flex align-items-center">
+                  <span>Snacks and Sweets</span>
+                </div>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">
+                <div class="d-flex align-items-center">
+                  <span>Frozen Foods</span>
+                </div>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#"><span>Electronics</span></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#"><span>Cleaning Supplies</span></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#"><span>Personal Care</span></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#"><span>Paper Products</span></a>
+            </li>
+            <li class="nav-item has-submenu">
+              <div class="nav-link">
+                <div class="d-flex align-items-center">
+                  <span>household appliances</span>
+                </div>
+                <i class="fas fa-arrow-right arrow-indicator"></i>
+              </div>
+
+              <div class="source-submenu">
+                <ul class="flyout-list-content">
+                  <li class="flyout-header">household appliances</li>
+                  <li><a href="#" class="sub-link">Food Cupboard</a></li>
+                </ul>
+              </div>
+
+              <div class="mobile-submenu-container"></div>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#"><span>Toys and Stationery</span></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#"><span>OUTLET</span></a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+
+    <div id="main">
+      <div class="hero-section d-flex justify-content-center">
+        <div class="container w-100 overflow-hidden">
+          <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide hero-slide">
+                <img
+                  class="img-fluid w-100 h-100"
+                  src="assets/1.webp"
+                  alt="Banner"
+                />
+              </div>
+              <div class="swiper-slide hero-slide">
+                <img
+                  class="img-fluid w-100 h-100"
+                  src="assets/6.webp"
+                  alt="Banner"
+                />
+              </div>
+              <div class="swiper-slide hero-slide">
+                <img
+                  class="img-fluid w-100 h-100"
+                  src="assets/landing1.png"
+                  alt="Banner"
+                />
+              </div>
+              <div class="swiper-slide hero-slide">
+                <img
+                  class="img-fluid w-100 h-100"
+                  src="assets/1.webp"
+                  alt="Banner"
+                />
+              </div>
+              <div class="swiper-slide hero-slide">
+                <img
+                  class="img-fluid w-100 h-100"
+                  src="assets/6.webp"
+                  alt="Banner"
+                />
+              </div>
+              <div class="swiper-slide hero-slide">
+                <img
+                  class="img-fluid w-100 h-100"
+                  src="assets/landing1.png"
+                  alt="Banner"
+                />
+              </div>
+            </div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-2 mb-5 promo-slider-section position-relative">
+        <div class="container">
+          <div class="swiper promoSwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide promo-slide">
+                <img
+                  src="assets/3.webp"
+                  class="promo-banner img-fluid"
+                  alt="Promo"
+                />
+              </div>
+              <div class="swiper-slide promo-slide">
+                <img
+                  src="assets/4.webp"
+                  class="promo-banner img-fluid"
+                  alt="Promo"
+                />
+              </div>
+              <div class="swiper-slide promo-slide">
+                <img
+                  src="assets/5.webp"
+                  class="promo-banner img-fluid"
+                  alt="Promo"
+                />
+              </div>
+              <div class="swiper-slide promo-slide">
+                <img
+                  src="assets/3.webp"
+                  class="promo-banner img-fluid"
+                  alt="Promo"
+                />
+              </div>
+              <div class="swiper-slide promo-slide">
+                <img
+                  src="assets/4.webp"
+                  class="promo-banner img-fluid"
+                  alt="Promo"
+                />
+              </div>
+              <div class="swiper-slide promo-slide">
+                <img
+                  src="assets/5.webp"
+                  class="promo-banner img-fluid"
+                  alt="Promo"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section class="categories-section container mb-5 position-relative">
+        <h2 class="section-title">Categories</h2>
+        <div class="categories-grid">
+          <div class="category-item">
+            <div class="image-container">
+              <img src="assets/fruits.webp" alt="Fruits & Vegetables" />
+            </div>
+            <p class="category-name">Fruits &<br />Vegetables</p>
+          </div>
+          <div class="category-item">
+            <div class="image-container">
+              <img src="assets/arrivals.webp" alt="New Arrivals" />
+            </div>
+            <p class="category-name">New Arrivals</p>
+          </div>
+          <div class="category-item">
+            <div class="image-container">
+              <img src="assets/water.webp" alt="Water" />
+            </div>
+            <p class="category-name">Water</p>
+          </div>
+          <div class="category-item">
+            <div class="image-container">
+              <img src="assets/dairy.webp" alt="Dairy, Eggs & Cheese" />
+            </div>
+            <p class="category-name">Dairy, Eggs &<br />Cheese</p>
+          </div>
+          <div class="category-item">
+            <div class="image-container">
+              <img src="assets/snacks.webp" alt="Snacks & Sweets" />
+            </div>
+            <p class="category-name">Snacks &<br />Sweets</p>
+          </div>
+          <div class="category-item">
+            <div class="image-container">
+              <img src="assets/meat.webp" alt="Meat & Poultry" />
+            </div>
+            <p class="category-name">Meat & Poultry</p>
+          </div>
+          <div class="category-item">
+            <div class="image-container">
+              <img src="assets/clean.webp" alt="Cleaning" />
+            </div>
+            <p class="category-name">Cleaning and<br />Household</p>
+          </div>
+          <!-- <div class="category-item">
+            <div class="image-container">
+              <img src="assets/food.webp" alt="Food Cupboard" />
+            </div>
+            <p class="category-name">Food Cupboard</p>
+          </div> -->
+        </div>
+      </section>
+
+      <div class="container mb-5 position-relative">
+        <h2 class="section-title">Best Deals</h2>
+        <div class="swiper dealsSwiper px-2">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="product-card">
+                <span class="discount-badge">-12%</span>
+                <div class="heart-badge"><i class="far fa-heart"></i></div>
+                <div class="prod-img-container">
+                  <img src="assets/domtey.jpg" class="prod-img" />
+                </div>
+                <h6 class="prod-title">Fine Prestige Tissue</h6>
+                <div class="price-container">
+                  <span class="old-price">84.95 EGP</span>
+                  <span class="current-price">74.95 EGP</span>
+                </div>
+                <button class="add-btn"><i class="fas fa-plus"></i></button>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="product-card">
+                <span class="discount-badge">-31%</span>
+                <div class="heart-badge"><i class="far fa-heart"></i></div>
+                <div class="prod-img-container">
+                  <img
+                    src="https://via.placeholder.com/200x200/ffffff/00aa00?text=Dettol"
+                    class="prod-img"
+                  />
+                </div>
+                <h6 class="prod-title">Dettol Hand Wash</h6>
+                <div class="price-container">
+                  <span class="old-price">179.95 EGP</span>
+                  <span class="current-price">124.95 EGP</span>
+                </div>
+                <button class="add-btn"><i class="fas fa-plus"></i></button>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="product-card">
+                <span class="discount-badge">-28%</span>
+                <div class="heart-badge"><i class="far fa-heart"></i></div>
+                <div class="prod-img-container">
+                  <img
+                    src="https://via.placeholder.com/200x200/f0f0f0/666666?text=Wipes"
+                    class="prod-img"
+                  />
+                </div>
+                <h6 class="prod-title">Hygiene Wipes</h6>
+                <div class="price-container">
+                  <span class="old-price">236.95 EGP</span>
+                  <span class="current-price">169.95 EGP</span>
+                </div>
+                <button class="add-btn"><i class="fas fa-plus"></i></button>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="product-card">
+                <span class="discount-badge">-10%</span>
+                <div class="heart-badge"><i class="far fa-heart"></i></div>
+                <div class="prod-img-container">
+                  <img
+                    src="https://via.placeholder.com/200x200/ff0000/FFFFFF?text=Signal"
+                    class="prod-img"
+                  />
+                </div>
+                <h6 class="prod-title">Signal Toothpaste</h6>
+                <div class="price-container">
+                  <span class="old-price">28.95 EGP</span>
+                  <span class="current-price">25.95 EGP</span>
+                </div>
+                <button class="add-btn"><i class="fas fa-plus"></i></button>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="product-card">
+                <span class="discount-badge">-15%</span>
+                <div class="heart-badge"><i class="far fa-heart"></i></div>
+                <div class="prod-img-container">
+                  <img
+                    src="https://via.placeholder.com/200x200/0000ff/FFFFFF?text=Perwoll"
+                    class="prod-img"
+                  />
+                </div>
+                <h6 class="prod-title">Perwoll Detergent</h6>
+                <div class="price-container">
+                  <span class="old-price">157.95 EGP</span>
+                  <span class="current-price">134.95 EGP</span>
+                </div>
+                <button class="add-btn"><i class="fas fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-button-prev-custom">
+          <i class="fas fa-chevron-left"></i>
+        </div>
+        <div class="swiper-button-next-custom">
+          <i class="fas fa-chevron-right"></i>
+        </div>
+      </div>
+
+      <a
+        class="whatsapp-btn"
+        href="https://wa.me/+201103400145"
+        target="_blank"
+      >
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+
+      <footer>
+        <div class="container">
+          <div class="row footer-content text-center">
+            <div class="col-md-3 col-sm-6 mb-4">
+              <img
+                src="assets/slogen (2).png"
+                class="img-fluid w-75 mb-1"
+                alt="slogen"
+              />
+              <ul>
+                <li><a href="#">FAQs</a></li>
+                <li><a href="#">Contact Us</a></li>
+              </ul>
+              <p class="copyright-text mt-0">
+                &copy;2026 – Day2Night | All right reserved
+              </p>
+            </div>
+            <div class="col-md-3 col-sm-6 mb-4">
+              <h5>About</h5>
+              <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About Us</a></li>
+              </ul>
+              <div class="social-icons mt-3">
+                <a href="https://www.facebook.com/Daytwonight" target="_blank"
+                  ><i class="fab fa-facebook-f"></i
+                ></a>
+                <a
+                  href="https://www.instagram.com/day2night.mall"
+                  target="_blank"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+                <a href="https://www.tiktok.com/@day2night.mall" target="_blank"
+                  ><i class="fa-brands fa-tiktok"></i
+                ></a>
+              </div>
+            </div>
+            <div class="col-md-3 col-sm-6 mb-4">
+              <h5>More</h5>
+              <ul>
+                <li><a href="#">Returns & Refunds</a></li>
+                <li><a href="#">Terms & Conditions</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+              </ul>
+            </div>
+            <div class="col-md-3 col-sm-6 mb-4">
+              <h5>Contact Details</h5>
+
+              <p class="mb-3" style="font-weight: 500">
+                <i class="fa-solid fa-location-dot me-1"></i>
+                Tanta - Alexandria Agricultural Road, next to Al Shajara
+                neighborhood
+              </p>
+              <ul>
+                <li>
+                  <i class="fa-solid fa-phone me-1"></i>
+                  <a
+                    href="tel:+201103400145"
+                    class="contact-link mb-2"
+                    style="font-weight: 500"
+                    >01103400145</a
+                  >
+                </li>
+                <li>
+                  <i class="fa-solid fa-envelope me-1"></i>
+                  <a
+                    href="mailto:sales@day2nightmall.com"
+                    class="contact-link mb-2"
+                    style="font-weight: 500"
+                    >sales@day2nightmall.com</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <div id="flyout-portal"></div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>

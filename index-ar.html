@@ -1,0 +1,750 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>داي2نايت</title>
+    <link rel="icon" type="image/x-icon" href="assets/logo.png" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+     <link rel="stylesheet" href="style-ar.css" /> 
+  </head>
+  <body>
+    <div class="top-bar">
+      <div class="container d-flex justify-content-between align-items-center">
+        <div class="d-flex align-items-center">
+          <i class="fa-solid fa-location-dot ms-2"></i>
+          <span class="fw-bold">طنطا</span>
+          <span class="mx-2 d-none d-md-inline">|</span>
+          <span class="d-none d-md-inline"
+            >طريق الإسكندرية الزراعي، بجوار حي الشجرة</span
+          >
+        </div>
+        <div>
+          <a href="index.html" class="text-decoration-none text-dark fw-bold"
+            >English</a
+          >
+          <span class="me-2">|</span>
+          <span
+            ><i class="fa-solid fa-phone"></i>
+            <a
+              href="tel:+201103400145"
+              class="text-decoration-none text-dark fw-bold"
+              >01103400145</a
+            ></span
+          >
+        </div>
+      </div>
+    </div>
+
+    <div class="container py-3">
+      <div class="row align-items-center">
+        <div class="col-md-4 d-none d-md-block"></div>
+        <div class="col-md-4 col-12 mb-3 mb-md-0">
+          <div
+            class="d-flex justify-content-between align-items-center d-md-block text-center"
+          >
+            <div
+              class="d-md-none cursor-pointer"
+              data-bs-toggle="offcanvas"
+              data-bs-target="#categoriesMenu"
+            >
+              <i
+                class="fas fa-bars fa-lg"
+                style="color: var(--primary-blue)"
+              ></i>
+            </div>
+            <a href="index-ar.html">
+              <img
+                src="assets/logo (3).png"
+                class="logo img-fluid"
+                alt="داي تو نايت"
+              />
+            </a>
+            <div class="d-md-none d-flex gap-3 align-items-center">
+              <i
+                class="far fa-user"
+                style="font-size: 1rem; color: var(--primary-blue)"
+              ></i>
+              <i
+                class="far fa-heart"
+                style="font-size: 1rem; color: var(--primary-blue)"
+              ></i>
+              <div class="position-relative d-inline-block">
+                <i
+                  class="fas fa-shopping-cart"
+                  style="font-size: 1rem; color: var(--primary-blue)"
+                ></i>
+                <span
+                  class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+                  style="font-size: 0.5rem; left: 80% !important"
+                  >2</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 col-12">
+          <div class="search-container ms-auto">
+            <input
+              type="text"
+              class="form-control search-input p-3"
+              placeholder="ابحث عن المنتجات..."
+            />
+            <button class="search-btn"><i class="fas fa-search"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom-menu container mb-4 d-none d-md-block">
+      <div
+        class="d-flex align-items-center justify-content-between border-bottom pb-3"
+      >
+        <div class="nav-scroller">
+          <div
+            class="fw-bold me-4 category-trigger"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#categoriesMenu"
+          >
+            <i class="fas fa-bars me-2"></i>
+            <span class="d-none d-sm-inline">جميع الفئات</span>
+          </div>
+          <a href="#" class="nav-link-custom">الفواكه والخضروات</a>
+          <a href="#" class="nav-link-custom">الألبان والبيض</a>
+          <a href="#" class="nav-link-custom">الوجبات الخفيفة</a>
+          <a href="#" class="nav-link-custom">اللحوم والدواجن</a>
+          <a href="#" class="nav-link-custom deals-link">عروض و خصومات</a>
+        </div>
+        <div class="user-icons d-flex align-items-center flex-shrink-0">
+          <i class="far fa-user icon-btn"></i>
+          <i class="far fa-heart icon-btn"></i>
+          <div class="position-relative d-inline-block">
+            <i class="fas fa-shopping-cart icon-btn"></i>
+            <span
+              class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+              style="font-size: 0.5rem; left: 80% !important"
+              >2</span
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="categoriesMenu">
+      <div class="offcanvas-header">
+        <div>
+          <h5 class="menu-title mb-0">ابدأ التسوق!</h5>
+          <p class="menu-subtitle small">حسب الفئات</p>
+        </div>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="offcanvas"
+          aria-label="Close"
+          id="closeSidebarBtn"
+        ></button>
+      </div>
+      <div class="offcanvas-body">
+        <nav class="navbar offcanvas-navbar w-100 p-0">
+          <ul class="navbar-nav w-100">
+            <li class="nav-item">
+              <a class="nav-link" href="#">
+                <div class="d-flex align-items-center">
+                  <!-- <img
+                    src="assets/logo (2).png"
+                    class="cat-img-nav"
+                    style="opacity: 0.8"
+                    alt="داي تو نايت"
+                  /> -->
+                  <span>العروض</span>
+                </div>
+              </a>
+            </li>
+
+            <li class="nav-item has-submenu">
+              <div class="nav-link">
+                <div class="d-flex align-items-center">
+                  <!-- <img src="assets/fruits.webp" class="cat-img-nav" /> -->
+                  <span> البقاله </span>
+                </div>
+                <!-- <i class="fas fa-arrow-left arrow-indicator"></i> -->
+              </div>
+
+              <!-- <div class="source-submenu">
+                <ul class="flyout-list-content">
+                  <li class="flyout-header">تسوق جميع الفواكه والخضروات</li>
+                  <li>
+                    <a href="#" class="sub-link">
+                      <span>الفواكه</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#" class="sub-link">
+                      <span>الخضروات</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#" class="sub-link">
+                      <span>حسب الوزن</span>
+                    </a>
+                  </li>
+                </ul>
+              </div> -->
+
+              <div class="mobile-submenu-container"></div>
+            </li>
+
+            <li class="nav-item has-submenu">
+              <div class="nav-link">
+                <div class="d-flex align-items-center">
+                  <!-- <img src="assets/meat.webp" class="cat-img-nav" /> -->
+                  <span>منتجات الالبان والجبنه </span>
+                </div>
+                <i class="fas fa-arrow-left arrow-indicator"></i>
+              </div>
+
+              <div class="source-submenu">
+                <ul class="flyout-list-content">
+                  <li class="flyout-header">
+                    <span>منتجات الالبان والجبنه </span>
+                  </li>
+                  <li>
+                    <a href="#" class="sub-link">منتجات الالبان </a>
+                  </li>
+                  <li><a href="#" class="sub-link">الجبنه </a></li>
+                  <!-- <li><a href="#" class="sub-link">المأكولات البحرية</a></li> -->
+                </ul>
+              </div>
+
+              <div class="mobile-submenu-container"></div>
+            </li>
+
+            <li class="nav-item has-submenu">
+              <div class="nav-link">
+                <div class="d-flex align-items-center">
+                  <!-- <img src="assets/dairy.webp" class="cat-img-nav" /> -->
+                  <span>المشروبات </span>
+                </div>
+                <i class="fas fa-arrow-left arrow-indicator"></i>
+              </div>
+
+              <div class="source-submenu">
+                <ul class="flyout-list-content">
+                  <li class="flyout-header">المشروبات</li>
+                  <li>
+                    <a href="#" class="sub-link"
+                      >مشروبات ساخنة (القهوه والشاي)</a
+                    >
+                  </li>
+                  <li><a href="#" class="sub-link">مشروبات باردة</a></li>
+                  <!-- <li><a href="#" class="sub-link">الزبادي</a></li> -->
+                </ul>
+              </div>
+
+              <div class="mobile-submenu-container"></div>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">
+                <div class="d-flex align-items-center">
+                  <!-- <img src="assets/snacks.webp" class="cat-img-nav" /> -->
+                  <span>سناكس وحلويات </span>
+                </div>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">
+                <div class="d-flex align-items-center">
+                  <!-- <img src="assets/clean.webp" class="cat-img-nav" /> -->
+                  <span>الاطعمه المجمده</span>
+                </div>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#"><span>ماكولات بحريه</span></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#"><span>الكترونيات</span></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#"><span>منطفات</span></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#"><span>العنايه الشخصيه</span></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#"><span>الورقيات</span></a>
+            </li>
+            <li class="nav-item has-submenu">
+              <div class="nav-link">
+                <div class="d-flex align-items-center">
+                  <!-- <img src="assets/dairy.webp" class="cat-img-nav" /> -->
+                  <span>ادوات منزليه</span>
+                </div>
+                <i class="fas fa-arrow-left arrow-indicator"></i>
+              </div>
+
+              <div class="source-submenu">
+                <ul class="flyout-list-content">
+                  <li class="flyout-header">ادوات منزليه</li>
+                  <li>
+                    <a href="#" class="sub-link">رفايع</a>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="mobile-submenu-container"></div>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#"><span>العاب واداوات مكتبيه</span></a>
+            </li>
+
+            <li class="nav-item has-submenu">
+              <div class="nav-link">
+                <div class="d-flex align-items-center">
+                  <!-- <img src="assets/dairy.webp" class="cat-img-nav" /> -->
+                  <span>OUTLET</span>
+                </div>
+              </div>
+
+
+
+              <div class="mobile-submenu-container"></div>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+
+    <div id="main">
+      <div class="hero-section d-flex justify-content-center">
+        <div class="container">
+          <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide hero-slide">
+                <img src="assets/1.webp" alt="بانر" />
+              </div>
+              <div class="swiper-slide hero-slide">
+                <img src="assets/1.webp" alt="بانر" />
+              </div>
+              <div class="swiper-slide hero-slide">
+                <img src="assets/1.webp" alt="بانر" />
+              </div>
+              <div class="swiper-slide hero-slide">
+                <img src="assets/1.webp" alt="بانر" />
+              </div>
+              <div class="swiper-slide hero-slide">
+                <img src="assets/1.webp" alt="بانر" />
+              </div>
+              <div class="swiper-slide hero-slide">
+                <img src="assets/1.webp" alt="بانر" />
+              </div>
+              <!-- <div class="swiper-slide hero-slide">
+                <img src="assets/6.webp" alt="بانر" />
+              </div>
+              <div class="swiper-slide hero-slide">
+                <img src="assets/landing1.png" alt="بانر" />
+              </div>
+              <div class="swiper-slide hero-slide">
+                <img src="assets/1.webp" alt="بانر" />
+              </div>
+              <div class="swiper-slide hero-slide">
+                <img src="assets/6.webp" alt="بانر" />
+              </div>
+              <div class="swiper-slide hero-slide">
+                <img src="assets/landing1.png" alt="بانر" />
+              </div> -->
+            </div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container mt-2 mb-5 promo-slider-section position-relative">
+        <div class="swiper promoSwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide promo-slide">
+              <img src="assets/3.webp" class="promo-banner" alt="عرض" />
+            </div>
+            <div class="swiper-slide promo-slide">
+              <img src="assets/4.webp" class="promo-banner" alt="عرض" />
+            </div>
+            <div class="swiper-slide promo-slide">
+              <img src="assets/5.webp" class="promo-banner" alt="عرض" />
+            </div>
+            <div class="swiper-slide promo-slide">
+              <img src="assets/3.webp" class="promo-banner" alt="عرض" />
+            </div>
+            <div class="swiper-slide promo-slide">
+              <img src="assets/4.webp" class="promo-banner" alt="عرض" />
+            </div>
+            <div class="swiper-slide promo-slide">
+              <img src="assets/5.webp" class="promo-banner" alt="عرض" />
+            </div>
+            <div class="swiper-slide promo-slide">
+              <img src="assets/3.webp" class="promo-banner" alt="عرض" />
+            </div>
+            <div class="swiper-slide promo-slide">
+              <img src="assets/4.webp" class="promo-banner" alt="عرض" />
+            </div>
+            <div class="swiper-slide promo-slide">
+              <img src="assets/5.webp" class="promo-banner" alt="عرض" />
+            </div>
+          </div>
+          <!-- <div class="swiper-pagination"></div> -->
+        </div>
+
+        <!-- <div class="swiper-button-prev-custom" id="promo-prev">
+          <i class="fas fa-chevron-left"></i>
+        </div>
+        <div class="swiper-button-next-custom" id="promo-next">
+          <i class="fas fa-chevron-right"></i>
+        </div> -->
+      </div>
+
+      <section class="categories-section container mb-5 position-relative">
+        <h2 class="section-title">الفئات</h2>
+        <div class="categories-grid">
+          <div class="category-item">
+            <div class="image-container">
+              <img src="assets/fruits.webp" alt="الفواكه والخضروات" />
+            </div>
+            <p class="category-name">الفواكه والخضروات</p>
+          </div>
+          <div class="category-item">
+            <div class="image-container">
+              <img src="assets/arrivals.webp" alt="الوافدون الجدد" />
+            </div>
+            <p class="category-name">الوافدون الجدد</p>
+          </div>
+          <div class="category-item">
+            <div class="image-container">
+              <img src="assets/water.webp" alt="المياه" />
+            </div>
+            <p class="category-name">المياه</p>
+          </div>
+          <div class="category-item">
+            <div class="image-container">
+              <img src="assets/dairy.webp" alt="الألبان والبيض والجبن" />
+            </div>
+            <p class="category-name">الألبان والبيض والجبن</p>
+          </div>
+          <div class="category-item">
+            <div class="image-container">
+              <img src="assets/snacks.webp" alt="الوجبات الخفيفة والحلويات" />
+            </div>
+            <p class="category-name">الوجبات الخفيفة والحلويات</p>
+          </div>
+          <div class="category-item">
+            <div class="image-container">
+              <img src="assets/meat.webp" alt="اللحوم والدواجن" />
+            </div>
+            <p class="category-name">اللحوم والدواجن</p>
+          </div>
+          <div class="category-item">
+            <div class="image-container">
+              <img src="assets/clean.webp" alt="التنظيف والمنزلية" />
+            </div>
+            <p class="category-name">الادوات المنزلية و التنظيف</p>
+          </div>
+          <!-- <div class="category-item">
+            <div class="image-container">
+              <img src="assets/food.webp" alt="خزانة الطعام" />
+            </div>
+            <p class="category-name">خزانة الطعام</p>
+          </div> -->
+        </div>
+      </section>
+
+      <div class="container mb-5 position-relative">
+        <h2 class="section-title">أفضل العروض</h2>
+        <div class="swiper dealsSwiper px-2">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="product-card">
+                <span class="discount-badge">-12%</span>
+                <div class="heart-badge"><i class="far fa-heart"></i></div>
+                <div class="prod-img-container">
+                  <img src="assets/domtey.jpg" class="prod-img" />
+                </div>
+                <h6 class="prod-title">تيشو فاين بريستيج</h6>
+                <div class="price-container">
+                  <span class="old-price">84.95 ج.م</span>
+                  <span class="current-price">74.95 ج.م</span>
+                </div>
+                <button class="add-btn"><i class="fas fa-plus"></i></button>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="product-card">
+                <span class="discount-badge">-31%</span>
+                <div class="heart-badge"><i class="far fa-heart"></i></div>
+                <div class="prod-img-container">
+                  <img
+                    src="https://via.placeholder.com/200x200/ffffff/00aa00?text=Dettol"
+                    class="prod-img"
+                  />
+                </div>
+                <h6 class="prod-title">غسول يد ديتول</h6>
+                <div class="price-container">
+                  <span class="old-price">179.95 ج.م</span>
+                  <span class="current-price">124.95 ج.م</span>
+                </div>
+                <button class="add-btn"><i class="fas fa-plus"></i></button>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="product-card">
+                <span class="discount-badge">-28%</span>
+                <div class="heart-badge"><i class="far fa-heart"></i></div>
+                <div class="prod-img-container">
+                  <img
+                    src="https://via.placeholder.com/200x200/f0f0f0/666666?text=Wipes"
+                    class="prod-img"
+                  />
+                </div>
+                <h6 class="prod-title">مناديل هيجين</h6>
+                <div class="price-container">
+                  <span class="old-price">236.95 ج.م</span>
+                  <span class="current-price">169.95 ج.م</span>
+                </div>
+                <button class="add-btn"><i class="fas fa-plus"></i></button>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="product-card">
+                <span class="discount-badge">-10%</span>
+                <div class="heart-badge"><i class="far fa-heart"></i></div>
+                <div class="prod-img-container">
+                  <img
+                    src="https://via.placeholder.com/200x200/ff0000/FFFFFF?text=Signal"
+                    class="prod-img"
+                  />
+                </div>
+                <h6 class="prod-title">معجون أسنان سيجنال</h6>
+                <div class="price-container">
+                  <span class="old-price">28.95 ج.م</span>
+                  <span class="current-price">25.95 ج.م</span>
+                </div>
+                <button class="add-btn"><i class="fas fa-plus"></i></button>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="product-card">
+                <span class="discount-badge">-15%</span>
+                <div class="heart-badge"><i class="far fa-heart"></i></div>
+                <div class="prod-img-container">
+                  <img
+                    src="https://via.placeholder.com/200x200/0000ff/FFFFFF?text=Perwoll"
+                    class="prod-img"
+                  />
+                </div>
+                <h6 class="prod-title">منظف بيروول</h6>
+                <div class="price-container">
+                  <span class="old-price">157.95 ج.م</span>
+                  <span class="current-price">134.95 ج.م</span>
+                </div>
+                <button class="add-btn"><i class="fas fa-plus"></i></button>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="product-card">
+                <span class="discount-badge">-12%</span>
+                <div class="heart-badge"><i class="far fa-heart"></i></div>
+                <div class="prod-img-container">
+                  <img src="assets/domtey.jpg" class="prod-img" />
+                </div>
+                <h6 class="prod-title">تيشو فاين بريستيج</h6>
+                <div class="price-container">
+                  <span class="old-price">84.95 ج.م</span>
+                  <span class="current-price">74.95 ج.م</span>
+                </div>
+                <button class="add-btn"><i class="fas fa-plus"></i></button>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="product-card">
+                <span class="discount-badge">-31%</span>
+                <div class="heart-badge"><i class="far fa-heart"></i></div>
+                <div class="prod-img-container">
+                  <img
+                    src="https://via.placeholder.com/200x200/ffffff/00aa00?text=Dettol"
+                    class="prod-img"
+                  />
+                </div>
+                <h6 class="prod-title">غسول يد ديتول</h6>
+                <div class="price-container">
+                  <span class="old-price">179.95 ج.م</span>
+                  <span class="current-price">124.95 ج.م</span>
+                </div>
+                <button class="add-btn"><i class="fas fa-plus"></i></button>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="product-card">
+                <span class="discount-badge">-28%</span>
+                <div class="heart-badge"><i class="far fa-heart"></i></div>
+                <div class="prod-img-container">
+                  <img
+                    src="https://via.placeholder.com/200x200/f0f0f0/666666?text=Wipes"
+                    class="prod-img"
+                  />
+                </div>
+                <h6 class="prod-title">مناديل هيجين</h6>
+                <div class="price-container">
+                  <span class="old-price">236.95 ج.م</span>
+                  <span class="current-price">169.95 ج.م</span>
+                </div>
+                <button class="add-btn"><i class="fas fa-plus"></i></button>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="product-card">
+                <span class="discount-badge">-10%</span>
+                <div class="heart-badge"><i class="far fa-heart"></i></div>
+                <div class="prod-img-container">
+                  <img
+                    src="https://via.placeholder.com/200x200/ff0000/FFFFFF?text=Signal"
+                    class="prod-img"
+                  />
+                </div>
+                <h6 class="prod-title">معجون أسنان سيجنال</h6>
+                <div class="price-container">
+                  <span class="old-price">28.95 ج.م</span>
+                  <span class="current-price">25.95 ج.م</span>
+                </div>
+                <button class="add-btn"><i class="fas fa-plus"></i></button>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="product-card">
+                <span class="discount-badge">-15%</span>
+                <div class="heart-badge"><i class="far fa-heart"></i></div>
+                <div class="prod-img-container">
+                  <img
+                    src="https://via.placeholder.com/200x200/0000ff/FFFFFF?text=Perwoll"
+                    class="prod-img"
+                  />
+                </div>
+                <h6 class="prod-title">منظف بيروول</h6>
+                <div class="price-container">
+                  <span class="old-price">157.95 ج.م</span>
+                  <span class="current-price">134.95 ج.م</span>
+                </div>
+                <button class="add-btn"><i class="fas fa-plus"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-button-prev-custom">
+          <i class="fas fa-chevron-left"></i>
+        </div>
+        <div class="swiper-button-next-custom">
+          <i class="fas fa-chevron-right"></i>
+        </div>
+      </div>
+
+      <a
+        class="whatsapp-btn"
+        href="https://wa.me/+201103400145"
+        target="_blank"
+      >
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+
+      <footer>
+        <div class="container">
+          <div class="row footer-content text-center">
+            <div class="col-md-3 col-sm-6 mb-4">
+              <img
+                src="assets/slogen (2).png"
+                class="img-fluid w-75 mb-1"
+                alt="شعار"
+              />
+              <ul>
+                <li><a href="#">الاسئلة الشائعة</a></li>
+                <li><a href="#">اتصل بنا</a></li>
+              </ul>
+              <p class="copyright-text mt-0">
+                &copy;2026 – داي2نايت | جميع الحقوق محفوظة
+              </p>
+            </div>
+            <div class="col-md-3 col-sm-6 mb-4">
+              <h5>عن داي تو نايت</h5>
+              <ul>
+                <li><a href="#">الرئيسية</a></li>
+                <li><a href="#">معلومات عنا</a></li>
+              </ul>
+              <div class="social-icons mt-3">
+                <a href="https://www.facebook.com/Daytwonight" target="_blank"
+                  ><i class="fab fa-facebook-f"></i
+                ></a>
+                <a
+                  href="https://www.instagram.com/day2night.mall"
+                  target="_blank"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+                <a href="https://www.tiktok.com/@day2night.mall" target="_blank"
+                  ><i class="fa-brands fa-tiktok"></i
+                ></a>
+              </div>
+            </div>
+            <div class="col-md-3 col-sm-6 mb-4">
+              <h5>المزيد</h5>
+              <ul>
+                <li><a href="#">الإرجاع والاستبدال</a></li>
+                <li><a href="#">الشروط والأحكام</a></li>
+                <li><a href="#">سياسة الخصوصية</a></li>
+              </ul>
+            </div>
+            <div class="col-md-3 col-sm-6 mb-4">
+              <h5>تفاصيل الاتصال</h5>
+              <p class="mb-3" style="font-weight: 500">
+                <i class="fa-solid fa-location-dot me-1"></i>
+                طنطا - طريق الإسكندرية الزراعي، بجوار حي الشجرة
+              </p>
+              <ul>
+                <li>
+                  <i class="fa-solid fa-phone-flip"></i>
+                  <a
+                    href="tel:+201103400145"
+                    class="contact-link mb-2"
+                    style="font-weight: 500"
+                    >01103400145</a
+                  >
+                </li>
+                <li>
+                  <i class="fa-solid fa-envelope me-1"></i>
+                  <a
+                    href="mailto:sales@day2nightmall.com"
+                    class="contact-link mb-2"
+                    style="font-weight: 500"
+                    >sales@day2nightmall.com</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <div id="flyout-portal" style="top: 186.802px; right: 345px"></div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>
